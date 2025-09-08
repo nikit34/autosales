@@ -2,24 +2,24 @@
 
 ## 🚀 Fastest Way to Get Started
 
-### Option 1: Automated Setup (Recommended)
+### Option 1: Local Development (Recommended)
 ```bash
-python run.py
+python run_local.py
 ```
 This script will:
 - Create virtual environment
 - Install all dependencies
-- Set up the database
+- Set up SQLite database
 - Create admin user (admin/admin123)
 - Populate with sample data
 - Start the development server
 
-### Option 2: Docker (Production-like)
+### Option 1b: Docker (If you prefer containers)
 ```bash
 docker-compose up --build
 ```
 
-### Option 3: Manual Setup
+### Option 2: Manual Setup
 ```bash
 # 1. Create virtual environment
 python -m venv venv
@@ -94,24 +94,46 @@ The website is fully responsive and works great on:
 
 ### Common Issues
 
-1. **Port already in use**
+1. **Docker database errors (no such table: cars_brand)**
+   ```bash
+   # Stop containers and rebuild
+   docker-compose down
+   docker-compose up --build
+   
+   # Or use the fix script:
+   # Windows:
+   .\fix_docker.ps1
+   # Linux/Mac:
+   ./fix_docker.sh
+   ```
+
+2. **Port already in use**
    ```bash
    python manage.py runserver 8001
    ```
 
-2. **Database errors**
+3. **Database errors (manual setup)**
    ```bash
-   python manage.py migrate --run-syncdb
+   python manage.py makemigrations
+   python manage.py migrate
    ```
 
-3. **Static files not loading**
+4. **Static files not loading**
    ```bash
    python manage.py collectstatic
    ```
 
-4. **Permission errors (Linux/Mac)**
+5. **Permission errors (Linux/Mac)**
    ```bash
    chmod +x run.py
+   chmod +x fix_docker.sh
+   ```
+
+6. **Docker build fails**
+   ```bash
+   # Clean everything and rebuild
+   docker system prune -a
+   docker-compose up --build
    ```
 
 ## 📞 Support

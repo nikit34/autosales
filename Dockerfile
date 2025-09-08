@@ -35,6 +35,9 @@ COPY . .
 # Copy frontend build
 COPY --from=frontend-builder /app/frontend/build ./frontend/build
 
+# Create directories for static and media files
+RUN mkdir -p staticfiles media
+
 # Collect static files
 RUN python manage.py collectstatic --noinput
 

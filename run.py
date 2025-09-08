@@ -48,6 +48,10 @@ def main():
     if not run_command(f"{pip_exe} install -r requirements.txt", "Installing Python dependencies"):
         sys.exit(1)
     
+    # Make migrations first
+    if not run_command(f"{python_exe} manage.py makemigrations", "Creating database migrations"):
+        print("⚠️  Migration creation failed, but continuing...")
+    
     # Run migrations
     if not run_command(f"{python_exe} manage.py migrate", "Running database migrations"):
         sys.exit(1)
