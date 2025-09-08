@@ -79,7 +79,7 @@ DATABASES = {
 }
 
 # Fallback to SQLite for development if PostgreSQL is not available
-if config('USE_SQLITE', default=False, cast=bool):
+if config('USE_SQLITE', default=True, cast=bool):
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.sqlite3',
