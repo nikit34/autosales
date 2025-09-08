@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="{% get_current_language as LANGUAGE_CODE %}{{ LANGUAGE_CODE }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% trans "AutoSales - Buy Cars in Portugal" %}</title>
+    <meta name="description" content="{% trans 'Find the best deals on used cars in Portugal. Affordable, reliable vehicles for exploring the country.' %}">
+    
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-gray-900">{% trans "AutoSales" %}</h1>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <!-- Language Switcher -->
+                    <div class="relative">
+                        <select id="language-selector" class="bg-white border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="en" {% if LANGUAGE_CODE == 'en' %}selected{% endif %}>English</option>
+                            <option value="pt" {% if LANGUAGE_CODE == 'pt' %}selected{% endif %}>Português</option>
+                            <option value="ru" {% if LANGUAGE_CODE == 'ru' %}selected{% endif %}>Русский</option>
+                        </select>
+                    </div>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition duration-300">
+                        <i class="fas fa-plus mr-2"></i>{% trans "Sell Car" %}
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6">{% trans "Find Your Perfect Car" %}</h2>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">{% trans "Affordable, reliable vehicles for exploring Portugal" %}</p>
+            
+            <!-- Search Bar -->
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg p-6 shadow-2xl">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Brand" %}</label>
+                            <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">{% trans "All Brands" %}</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Price Range" %}</label>
+                            <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">{% trans "Any Price" %}</option>
+                                <option value="0-2000">€0 - €2,000</option>
+                                <option value="2000-5000">€2,000 - €5,000</option>
+                                <option value="5000-10000">€5,000 - €10,000</option>
+                                <option value="10000+">€10,000+</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Year" %}</label>
+                            <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">{% trans "Any Year" %}</option>
+                                <option value="2020+">2020+</option>
+                                <option value="2015-2019">2015-2019</option>
+                                <option value="2010-2014">2010-2014</option>
+                                <option value="2005-2009">2005-2009</option>
+                            </select>
+                        </div>
+                        <div class="flex items-end">
+                            <button class="w-full bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700 transition duration-300">
+                                <i class="fas fa-search mr-2"></i>{% trans "Search" %}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Filters -->
+        <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">{% trans "Refine Your Search" %}</h3>
+            <div class="grid grid-cols-1 md:grid-cols-6 gap-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Fuel Type" %}</label>
+                    <select class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">{% trans "All Types" %}</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Transmission" %}</label>
+                    <select class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">{% trans "All Types" %}</option>
+                        <option value="manual">{% trans "Manual" %}</option>
+                        <option value="automatic">{% trans "Automatic" %}</option>
+                        <option value="semi_automatic">{% trans "Semi-automatic" %}</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Condition" %}</label>
+                    <select class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">{% trans "All Conditions" %}</option>
+                        <option value="excellent">{% trans "Excellent" %}</option>
+                        <option value="good">{% trans "Good" %}</option>
+                        <option value="fair">{% trans "Fair" %}</option>
+                        <option value="poor">{% trans "Poor" %}</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Max Mileage" %}</label>
+                    <input type="number" placeholder="{% trans 'e.g. 100000' %}" class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">{% trans "Location" %}</label>
+                    <input type="text" placeholder="{% trans 'e.g. Lisbon' %}" class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="flex items-end">
+                    <button class="w-full bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-gray-700 transition duration-300">
+                        <i class="fas fa-filter mr-2"></i>{% trans "Apply Filters" %}
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="cars-grid">
+            <!-- Cars will be loaded here via JavaScript -->
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="text-center py-8 hidden">
+            <i class="fas fa-spinner fa-spin text-4xl text-blue-600"></i>
+            <p class="mt-4 text-gray-600">{% trans "Loading cars..." %}</p>
+        </div>
+
+        <!-- No Results -->
+        <div id="no-results" class="text-center py-12 hidden">
+            <i class="fas fa-car text-6xl text-gray-400 mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">{% trans "No cars found" %}</h3>
+            <p class="text-gray-600">{% trans "Try adjusting your search criteria" %}</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">{% trans "AutoSales" %}</h3>
+                    <p class="text-gray-400">{% trans "Your trusted partner for finding affordable cars in Portugal." %}</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">{% trans "Quick Links" %}</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">{% trans "Browse Cars" %}</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">{% trans "Sell Your Car" %}</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">{% trans "Contact Us" %}</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">{% trans "Contact" %}</h4>
+                    <p class="text-gray-400">{% trans "Email: info@autosales.pt" %}</p>
+                    <p class="text-gray-400">{% trans "Phone: +351 XXX XXX XXX" %}</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 AutoSales. {% trans "All rights reserved." %}</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Language switcher
+        document.getElementById('language-selector').addEventListener('change', function() {
+            const selectedLanguage = this.value;
+            const currentPath = window.location.pathname;
+            const newPath = currentPath.replace(/^\/[a-z]{2}\//, `/${selectedLanguage}/`);
+            window.location.href = newPath;
+        });
+
+        // Load cars from API
+        async function loadCars() {
+            const loading = document.getElementById('loading');
+            const carsGrid = document.getElementById('cars-grid');
+            const noResults = document.getElementById('no-results');
+            
+            loading.classList.remove('hidden');
+            carsGrid.innerHTML = '';
+            noResults.classList.add('hidden');
+
+            try {
+                const response = await fetch('/api/cars/');
+                const data = await response.json();
+                
+                loading.classList.add('hidden');
+                
+                if (data.results && data.results.length > 0) {
+                    data.results.forEach(car => {
+                        const carCard = createCarCard(car);
+                        carsGrid.appendChild(carCard);
+                    });
+                } else {
+                    noResults.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error('Error loading cars:', error);
+                loading.classList.add('hidden');
+                noResults.classList.remove('hidden');
+            }
+        }
+
+        // Create car card HTML
+        function createCarCard(car) {
+            const card = document.createElement('div');
+            card.className = 'bg-white rounded-lg shadow-md overflow-hidden card-hover';
+            
+            const imageUrl = car.primary_image ? car.primary_image.image : '/static/images/no-image.jpg';
+            const price = new Intl.NumberFormat('pt-PT', {
+                style: 'currency',
+                currency: 'EUR'
+            }).format(car.price);
+            
+            card.innerHTML = `
+                <div class="relative">
+                    <img src="${imageUrl}" alt="${car.brand.name} ${car.model}" class="w-full h-48 object-cover">
+                    <div class="absolute top-2 right-2 bg-green-500 text-white px-2 py-1 rounded text-sm font-semibold">
+                        ${car.condition}
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">${car.brand.name} ${car.model}</h3>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-2xl font-bold text-blue-600">${price}</span>
+                        <span class="text-sm text-gray-500">${car.year}</span>
+                    </div>
+                    <div class="text-sm text-gray-600 space-y-1">
+                        <div><i class="fas fa-tachometer-alt mr-2"></i>${car.mileage.toLocaleString()} km</div>
+                        <div><i class="fas fa-gas-pump mr-2"></i>${car.fuel_type.name}</div>
+                        <div><i class="fas fa-cog mr-2"></i>${car.transmission}</div>
+                        <div><i class="fas fa-map-marker-alt mr-2"></i>${car.location}</div>
+                    </div>
+                    <button class="w-full mt-4 bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 transition duration-300">
+                        {% trans "View Details" %}
+                    </button>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // Load cars on page load
+        document.addEventListener('DOMContentLoaded', loadCars);
+    </script>
+</body>
+</html>

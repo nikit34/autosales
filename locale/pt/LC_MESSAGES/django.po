@@ -1,0 +1,222 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "AutoSales - Buy Cars in Portugal"
+msgstr "AutoSales - Comprar Carros em Portugal"
+
+msgid "Find the best deals on used cars in Portugal. Affordable, reliable vehicles for exploring the country."
+msgstr "Encontre as melhores ofertas de carros usados em Portugal. Veículos acessíveis e confiáveis para explorar o país."
+
+msgid "Find Your Perfect Car"
+msgstr "Encontre o Seu Carro Perfeito"
+
+msgid "Affordable, reliable vehicles for exploring Portugal"
+msgstr "Veículos acessíveis e confiáveis para explorar Portugal"
+
+msgid "Sell Car"
+msgstr "Vender Carro"
+
+msgid "Brand"
+msgstr "Marca"
+
+msgid "All Brands"
+msgstr "Todas as Marcas"
+
+msgid "Price Range"
+msgstr "Faixa de Preço"
+
+msgid "Any Price"
+msgstr "Qualquer Preço"
+
+msgid "Year"
+msgstr "Ano"
+
+msgid "Any Year"
+msgstr "Qualquer Ano"
+
+msgid "Search"
+msgstr "Pesquisar"
+
+msgid "Refine Your Search"
+msgstr "Refinar Sua Pesquisa"
+
+msgid "Fuel Type"
+msgstr "Tipo de Combustível"
+
+msgid "All Types"
+msgstr "Todos os Tipos"
+
+msgid "Transmission"
+msgstr "Transmissão"
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Semi-automatic"
+msgstr "Semi-automático"
+
+msgid "Condition"
+msgstr "Condição"
+
+msgid "All Conditions"
+msgstr "Todas as Condições"
+
+msgid "Excellent"
+msgstr "Excelente"
+
+msgid "Good"
+msgstr "Bom"
+
+msgid "Fair"
+msgstr "Regular"
+
+msgid "Poor"
+msgstr "Ruim"
+
+msgid "Max Mileage"
+msgstr "Quilometragem Máxima"
+
+msgid "e.g. 100000"
+msgstr "ex. 100000"
+
+msgid "Location"
+msgstr "Localização"
+
+msgid "e.g. Lisbon"
+msgstr "ex. Lisboa"
+
+msgid "Apply Filters"
+msgstr "Aplicar Filtros"
+
+msgid "Loading cars..."
+msgstr "Carregando carros..."
+
+msgid "No cars found"
+msgstr "Nenhum carro encontrado"
+
+msgid "Try adjusting your search criteria"
+msgstr "Tente ajustar seus critérios de pesquisa"
+
+msgid "View Details"
+msgstr "Ver Detalhes"
+
+msgid "Your trusted partner for finding affordable cars in Portugal."
+msgstr "Seu parceiro de confiança para encontrar carros acessíveis em Portugal."
+
+msgid "Quick Links"
+msgstr "Links Rápidos"
+
+msgid "Browse Cars"
+msgstr "Navegar Carros"
+
+msgid "Sell Your Car"
+msgstr "Vender Seu Carro"
+
+msgid "Contact Us"
+msgstr "Entre em Contato"
+
+msgid "Contact"
+msgstr "Contato"
+
+msgid "Email: info@autosales.pt"
+msgstr "Email: info@autosales.pt"
+
+msgid "Phone: +351 XXX XXX XXX"
+msgstr "Telefone: +351 XXX XXX XXX"
+
+msgid "All rights reserved."
+msgstr "Todos os direitos reservados."
+
+# Model translations
+msgid "Brand Name"
+msgstr "Nome da Marca"
+
+msgid "Country"
+msgstr "País"
+
+msgid "Brands"
+msgstr "Marcas"
+
+msgid "Fuel Type"
+msgstr "Tipo de Combustível"
+
+msgid "Fuel Type (Portuguese)"
+msgstr "Tipo de Combustível (Português)"
+
+msgid "Fuel Type (Russian)"
+msgstr "Tipo de Combustível (Russo)"
+
+msgid "Fuel Types"
+msgstr "Tipos de Combustível"
+
+msgid "Owner"
+msgstr "Proprietário"
+
+msgid "Model"
+msgstr "Modelo"
+
+msgid "Year"
+msgstr "Ano"
+
+msgid "Price (€)"
+msgstr "Preço (€)"
+
+msgid "Mileage (km)"
+msgstr "Quilometragem (km)"
+
+msgid "Transmission"
+msgstr "Transmissão"
+
+msgid "Condition"
+msgstr "Condição"
+
+msgid "Description"
+msgstr "Descrição"
+
+msgid "Location"
+msgstr "Localização"
+
+msgid "Phone"
+msgstr "Telefone"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Is Active"
+msgstr "Está Ativo"
+
+msgid "Car"
+msgstr "Carro"
+
+msgid "Cars"
+msgstr "Carros"
+
+msgid "Image"
+msgstr "Imagem"
+
+msgid "Primary Image"
+msgstr "Imagem Principal"
+
+msgid "Car Image"
+msgstr "Imagem do Carro"
+
+msgid "Car Images"
+msgstr "Imagens do Carro"

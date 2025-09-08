@@ -1,0 +1,226 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "AutoSales - Buy Cars in Portugal"
+msgstr "AutoSales - Buy Cars in Portugal"
+
+msgid "Find the best deals on used cars in Portugal. Affordable, reliable vehicles for exploring the country."
+msgstr "Find the best deals on used cars in Portugal. Affordable, reliable vehicles for exploring the country."
+
+msgid "Find Your Perfect Car"
+msgstr "Find Your Perfect Car"
+
+msgid "Affordable, reliable vehicles for exploring Portugal"
+msgstr "Affordable, reliable vehicles for exploring Portugal"
+
+msgid "Sell Car"
+msgstr "Sell Car"
+
+msgid "Brand"
+msgstr "Brand"
+
+msgid "All Brands"
+msgstr "All Brands"
+
+msgid "Price Range"
+msgstr "Price Range"
+
+msgid "Any Price"
+msgstr "Any Price"
+
+msgid "Year"
+msgstr "Year"
+
+msgid "Any Year"
+msgstr "Any Year"
+
+msgid "Search"
+msgstr "Search"
+
+msgid "Refine Your Search"
+msgstr "Refine Your Search"
+
+msgid "Fuel Type"
+msgstr "Fuel Type"
+
+msgid "All Types"
+msgstr "All Types"
+
+msgid "Transmission"
+msgstr "Transmission"
+
+msgid "All Types"
+msgstr "All Types"
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "Automatic"
+msgstr "Automatic"
+
+msgid "Semi-automatic"
+msgstr "Semi-automatic"
+
+msgid "Condition"
+msgstr "Condition"
+
+msgid "All Conditions"
+msgstr "All Conditions"
+
+msgid "Excellent"
+msgstr "Excellent"
+
+msgid "Good"
+msgstr "Good"
+
+msgid "Fair"
+msgstr "Fair"
+
+msgid "Poor"
+msgstr "Poor"
+
+msgid "Max Mileage"
+msgstr "Max Mileage"
+
+msgid "e.g. 100000"
+msgstr "e.g. 100000"
+
+msgid "Location"
+msgstr "Location"
+
+msgid "e.g. Lisbon"
+msgstr "e.g. Lisbon"
+
+msgid "Apply Filters"
+msgstr "Apply Filters"
+
+msgid "Loading cars..."
+msgstr "Loading cars..."
+
+msgid "No cars found"
+msgstr "No cars found"
+
+msgid "Try adjusting your search criteria"
+msgstr "Try adjusting your search criteria"
+
+msgid "View Details"
+msgstr "View Details"
+
+msgid "Your trusted partner for finding affordable cars in Portugal."
+msgstr "Your trusted partner for finding affordable cars in Portugal."
+
+msgid "Quick Links"
+msgstr "Quick Links"
+
+msgid "Browse Cars"
+msgstr "Browse Cars"
+
+msgid "Sell Your Car"
+msgstr "Sell Your Car"
+
+msgid "Contact Us"
+msgstr "Contact Us"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Email: info@autosales.pt"
+msgstr "Email: info@autosales.pt"
+
+msgid "Phone: +351 XXX XXX XXX"
+msgstr "Phone: +351 XXX XXX XXX"
+
+msgid "All rights reserved."
+msgstr "All rights reserved."
+
+# Model translations
+msgid "Brand Name"
+msgstr "Brand Name"
+
+msgid "Country"
+msgstr "Country"
+
+msgid "Brands"
+msgstr "Brands"
+
+msgid "Fuel Type"
+msgstr "Fuel Type"
+
+msgid "Fuel Type (Portuguese)"
+msgstr "Fuel Type (Portuguese)"
+
+msgid "Fuel Type (Russian)"
+msgstr "Fuel Type (Russian)"
+
+msgid "Fuel Types"
+msgstr "Fuel Types"
+
+msgid "Owner"
+msgstr "Owner"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Year"
+msgstr "Year"
+
+msgid "Price (€)"
+msgstr "Price (€)"
+
+msgid "Mileage (km)"
+msgstr "Mileage (km)"
+
+msgid "Transmission"
+msgstr "Transmission"
+
+msgid "Condition"
+msgstr "Condition"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Location"
+msgstr "Location"
+
+msgid "Phone"
+msgstr "Phone"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Is Active"
+msgstr "Is Active"
+
+msgid "Car"
+msgstr "Car"
+
+msgid "Cars"
+msgstr "Cars"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "Primary Image"
+msgstr "Primary Image"
+
+msgid "Car Image"
+msgstr "Car Image"
+
+msgid "Car Images"
+msgstr "Car Images"

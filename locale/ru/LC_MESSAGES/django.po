@@ -1,0 +1,222 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "AutoSales - Buy Cars in Portugal"
+msgstr "AutoSales - Покупка автомобилей в Португалии"
+
+msgid "Find the best deals on used cars in Portugal. Affordable, reliable vehicles for exploring the country."
+msgstr "Найдите лучшие предложения подержанных автомобилей в Португалии. Доступные и надежные автомобили для изучения страны."
+
+msgid "Find Your Perfect Car"
+msgstr "Найдите Свой Идеальный Автомобиль"
+
+msgid "Affordable, reliable vehicles for exploring Portugal"
+msgstr "Доступные и надежные автомобили для изучения Португалии"
+
+msgid "Sell Car"
+msgstr "Продать Автомобиль"
+
+msgid "Brand"
+msgstr "Марка"
+
+msgid "All Brands"
+msgstr "Все Марки"
+
+msgid "Price Range"
+msgstr "Диапазон Цен"
+
+msgid "Any Price"
+msgstr "Любая Цена"
+
+msgid "Year"
+msgstr "Год"
+
+msgid "Any Year"
+msgstr "Любой Год"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Refine Your Search"
+msgstr "Уточнить Поиск"
+
+msgid "Fuel Type"
+msgstr "Тип Топлива"
+
+msgid "All Types"
+msgstr "Все Типы"
+
+msgid "Transmission"
+msgstr "Коробка Передач"
+
+msgid "Manual"
+msgstr "Механическая"
+
+msgid "Automatic"
+msgstr "Автоматическая"
+
+msgid "Semi-automatic"
+msgstr "Полуавтоматическая"
+
+msgid "Condition"
+msgstr "Состояние"
+
+msgid "All Conditions"
+msgstr "Все Состояния"
+
+msgid "Excellent"
+msgstr "Отличное"
+
+msgid "Good"
+msgstr "Хорошее"
+
+msgid "Fair"
+msgstr "Удовлетворительное"
+
+msgid "Poor"
+msgstr "Плохое"
+
+msgid "Max Mileage"
+msgstr "Максимальный Пробег"
+
+msgid "e.g. 100000"
+msgstr "напр. 100000"
+
+msgid "Location"
+msgstr "Местоположение"
+
+msgid "e.g. Lisbon"
+msgstr "напр. Лиссабон"
+
+msgid "Apply Filters"
+msgstr "Применить Фильтры"
+
+msgid "Loading cars..."
+msgstr "Загрузка автомобилей..."
+
+msgid "No cars found"
+msgstr "Автомобили не найдены"
+
+msgid "Try adjusting your search criteria"
+msgstr "Попробуйте изменить критерии поиска"
+
+msgid "View Details"
+msgstr "Подробнее"
+
+msgid "Your trusted partner for finding affordable cars in Portugal."
+msgstr "Ваш надежный партнер для поиска доступных автомобилей в Португалии."
+
+msgid "Quick Links"
+msgstr "Быстрые Ссылки"
+
+msgid "Browse Cars"
+msgstr "Просмотр Автомобилей"
+
+msgid "Sell Your Car"
+msgstr "Продать Ваш Автомобиль"
+
+msgid "Contact Us"
+msgstr "Связаться с Нами"
+
+msgid "Contact"
+msgstr "Контакты"
+
+msgid "Email: info@autosales.pt"
+msgstr "Email: info@autosales.pt"
+
+msgid "Phone: +351 XXX XXX XXX"
+msgstr "Телефон: +351 XXX XXX XXX"
+
+msgid "All rights reserved."
+msgstr "Все права защищены."
+
+# Model translations
+msgid "Brand Name"
+msgstr "Название Марки"
+
+msgid "Country"
+msgstr "Страна"
+
+msgid "Brands"
+msgstr "Марки"
+
+msgid "Fuel Type"
+msgstr "Тип Топлива"
+
+msgid "Fuel Type (Portuguese)"
+msgstr "Тип Топлива (Португальский)"
+
+msgid "Fuel Type (Russian)"
+msgstr "Тип Топлива (Русский)"
+
+msgid "Fuel Types"
+msgstr "Типы Топлива"
+
+msgid "Owner"
+msgstr "Владелец"
+
+msgid "Model"
+msgstr "Модель"
+
+msgid "Year"
+msgstr "Год"
+
+msgid "Price (€)"
+msgstr "Цена (€)"
+
+msgid "Mileage (km)"
+msgstr "Пробег (км)"
+
+msgid "Transmission"
+msgstr "Коробка Передач"
+
+msgid "Condition"
+msgstr "Состояние"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Location"
+msgstr "Местоположение"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Is Active"
+msgstr "Активен"
+
+msgid "Car"
+msgstr "Автомобиль"
+
+msgid "Cars"
+msgstr "Автомобили"
+
+msgid "Image"
+msgstr "Изображение"
+
+msgid "Primary Image"
+msgstr "Основное Изображение"
+
+msgid "Car Image"
+msgstr "Изображение Автомобиля"
+
+msgid "Car Images"
+msgstr "Изображения Автомобиля"
